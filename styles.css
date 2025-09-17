@@ -1,0 +1,27 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after{
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.4;
+}
+
+h1 {
+    font-size: 3.33em;
+    font-variant: small-caps;
+    line-height: 1;
+}
+
+p{
+    font-size: 1.23rem;
+    font-weight: bold;
+}
